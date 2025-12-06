@@ -1,0 +1,311 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: ;
+}
+
+.navbar {
+    display: flex;
+    margin-top: 100px;
+
+}
+
+.shop {
+    display: flex;
+    gap: 35px;
+    margin-left: 200px;
+}
+
+.ourplase {
+    display: flex;
+    text-align: center;
+    margin-left: 500px;
+    color: #35312E;
+}
+
+.faqs {
+    display: flex;
+    gap: 20px;
+    margin-left: 550px;
+}
+
+.img {
+    width: 1440px;
+    height: 605px;
+    margin-left: 200px;
+    margin-top: 20px;
+}
+
+.parag {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    margin-top: -400px;
+    margin-left: 600px;
+}
+
+
+.big-parag {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 50px;
+    line-height: 72px;
+    letter-spacing: 1px;
+    margin-left: 600px;
+}
+
+.orange {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 20.4px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+    margin-left: 600px;
+    width: 248px;
+    height: 60px;
+    background-color: orange;
+    color: #ffffff;
+}
+
+.container-2 {
+    width: 1440px;
+    height: 212px;
+    margin-left: 200px;
+    background-color: #F5F1E9;
+    text-align: center;
+}
+
+.frame {
+    width: 1048px;
+    height: 61px;
+    top: 0.2px;
+    opacity: 1;
+    margin-top: 200px;
+    text-align: center;
+    font-size: 45px;
+    margin-left: 200px;
+}
+
+.img-command {
+    display: flex;
+    margin-top: 100px;
+    margin-left: 400px;
+    gap: 60px;
+
+}
+
+.container-3 {
+    display: flex;
+    gap: 80px;
+}
+
+.welcome {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 41px;
+    line-height: 46.2px;
+    letter-spacing: 1.25px;
+    text-align: center;
+    margin-top: 200px;
+    margin-left: 500px;
+
+}
+
+.at-gout {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 25.92px;
+    letter-spacing: 0%;
+    margin-top: 200px;
+}
+
+.designed {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 48px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.command-img {
+    width: 345px;
+    height: 30px;
+    margin-top: 100px;
+    margin-left: 800px;
+}
+
+.box {
+    width: 1440px;
+    height: 453px;
+    margin-left: 200px;
+    margin-top: 40px;
+}
+
+.from {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 33px;
+    line-height: 55.2px;
+    letter-spacing: 1.2px;
+    text-align: center;
+    margin-top: 120px;
+}
+
+
+.make {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28.98px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.img-command-5 {
+    display: flex;
+    gap: 10px;
+    margin-left: 200px;
+}
+
+.dirty {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 11px;
+    line-height: 20.4px;
+    letter-spacing: 2px;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 0 auto;
+    margin-top: 300px;
+}
+
+.full-stack {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 46.08px;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.follow {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 12px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    text-transform: uppercase;
+    width: 206px;
+    height: 55px;
+    color: black;
+    background-color: #ffffff;
+    border-radius: 10PX;
+    margin-top: 80px;
+    margin-left: 850px;
+}
+
+.img-6 {
+    display: flex;
+    gap: 600px;
+    margin-top: -400px;
+    margin-left: 200px;
+}
+
+.Keep {
+    display: flex;
+    justify-content: space-between;
+    background-color: #35312E;
+    width: 1560px;
+    height: 600px;
+    margin-left: 200px;
+    margin-top: 100PX;
+    color: #ffffffff;
+}
+
+.watch {
+    margin-top: 200px;
+    margin-left: 200px;
+}
+
+.touch-2 {
+    margin-top: 20px;
+}
+
+.email {
+    margin-top: 50px;
+}
+
+.Submit {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.shopped {
+    display: flex;
+    gap: 100px;
+    margin-top: 200px;
+    margin-right: 50px;
+}
+
+.faks {
+    margin-top: 20px;
+    color: #F5F1E999;
+    ;
+}
+
+.shopping {
+    margin-top: 20px;
+    color: #F5F1E999;
+    ;
+}
+
+.ilova {
+    margin-top: 20px;
+    color: #F5F1E999;
+}
+.our{
+    display: flex;
+    justify-content: space-between;
+    background-color:#F5F1E999 ;
+    width: 1560px;
+    margin-left: 200px;
+
+}
+
+.sayt{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 14px;
+line-height: 27.2px;
+letter-spacing: 0%;
+margin-top: 20px;
+margin-left: 200px;
+}
+.sayt-2{
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    margin-right: 200px;
+}
+
+
+
+
+
+
